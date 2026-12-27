@@ -206,11 +206,3 @@ MIT License
 💡 Inspiration
 
 Inspired by ERP systems like Odoo, reimagined for modern school workflows with a clean UI and scalable architecture.
-
----
-
-If you want next level 🔥:
-- I can add **badges (stars, forks, tech stack icons)**
-- Add **screenshots section**
-- Or turn this into a **portfolio-level README that gets recruiters’ attention**
-Just tell me 👍
